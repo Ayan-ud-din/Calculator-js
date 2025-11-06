@@ -1,0 +1,49 @@
+ <!DOCTYPE html>
+ <html lang="en">
+ <head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Calculator</title>
+    <link rel="stylesheet" href="style.css">
+ </head>
+ <body >
+     <div class="calculator">
+    <div class="display">
+        <input type="text" id="input">
+    </div>
+    <div class="kaam">
+     <div class="row">
+    <button onclick="delBtn()" id="delBtn" class="pink">DEL</button>
+    <button onclick="clearBtn()" id="clearBtn" class="pink" >AC</button>
+    <button onclick="func('%')">%</button>
+    <button style="font-size: medium;background-color:    rgb(255, 153, 194);;" onclick="Myname('made by ayan-uddin')" class="pink"> by ayan-uddin</button>
+ 
+ </div>
+ <div class="row">
+    <button onclick="func('7')" >7</button>
+    <button onclick="func('8')" >8</button>
+    <button onclick="func('9')" >9</button>
+    <button onclick="func('+')" >+</button>
+ </div>
+ <div class="row">
+    <button onclick="func('4')" >4</button>
+    <button onclick="func('5')" >5</button>
+    <button onclick="func('6')" >6</button>
+    <button onclick="func('-')" >-</button>
+ </div>
+ <div class="row">
+    <button onclick="func('1')" >1</button>
+    <button onclick="func('2')" >2</button>
+    <button onclick="func('3')"  >3</button>
+    <button onclick="func('*')" >*</button>
+ </div>
+ <div class="row" id="last">
+    <button onclick="func('0')" >0</button>
+    <button onclick="func('.')" >.</button>
+    <button onclick="func('/')" >/</button>
+    <button onclick="calculate()" id="equalBtn" class="pink" >=</button></div>
+ </div></div>
+
+ <script src="app.js"></script>
+ </body>
+ </html>

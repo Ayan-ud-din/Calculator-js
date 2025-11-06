@@ -1,0 +1,90 @@
+/* @import url('https://fonts.googleapis.com/css2?family=Orbitron:wght@400;700&display=swap'); */
+
+
+ @import url('https://fonts.googleapis.com/css2?family=Wallpoet&display=swap');
+
+/* 
+  font-family: 'Wallpoet', sans-serif; */
+
+
+ 
+ 
+ body{
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    width: 100%;
+    min-height: 100vh;
+    background:linear-gradient(45deg, rgb(153, 0, 255),rgb(251, 251, 251));
+    overflow: hidden;
+    font-family: 'Gill Sans', 'Gill Sans MT', Calibri, 'Trebuchet MS', sans-serif;
+ }
+ .calculator{
+    background-color: rgb(0, 157, 255);
+    box-shadow: rgba(0, 0, 0, 0.25) 0px 54px 55px, rgba(0, 0, 0, 0.12) 0px -12px 30px, rgba(0, 0, 0, 0.12) 0px 4px 6px, rgba(0, 0, 0, 0.17) 0px 12px 13px, rgba(0, 0, 0, 0.09) 0px -3px 5px;
+    border-radius: 32px;
+    cursor: pointer;
+
+ }
+ 
+ .kaam{
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+    justify-content: center;
+    gap: 10px;
+    width: 100%;
+ }
+ .kaam button{
+    width: 100px;
+    height: 100px;
+    font-size: xx-large;
+    border-radius: 40px;
+    border: 0.1px solid white;
+    background-color: transparent;
+    box-shadow: rgba(0, 0, 0, 0.25) 0px 54px 55px, rgba(0, 0, 0, 0.12) 0px -12px 30px, rgba(0, 0, 0, 0.12) 0px 4px 6px, rgba(0, 0, 0, 0.17) 0px 12px 13px, rgba(0, 0, 0, 0.09) 0px -3px 5px;
+   
+ }
+
+ #last{
+    margin-bottom: 10px;
+ }
+ input{
+    width: 450px;
+    height: 20vh;
+    margin-bottom: 10px;
+    border-top-right-radius: 32px;
+    border-top-left-radius: 32px;
+    border: none;
+   text-align: end;
+/* font-family: "orbitron"; */
+font-family: 'Wallpoet', sans-serif;
+    font-size: 83px;
+    color: rgb(28, 123, 164) !important;
+
+ }
+
+ #delBtn{
+   background-color: rgb(255, 153, 194);
+ }
+ #clearBtn{
+   background-color: rgb(255, 153, 194);
+ }
+
+ #equalBtn{
+    background-color: rgb(255, 153, 194);
+ }
+
+ .pink :active{
+     background-color: rgb(255, 53, 134) !important;
+ }
+
+
+ button:hover{
+   background-color: rgb(113, 172, 210) ;
+  
+ }
+ button:active{
+   background-color: rgb(1, 105, 170) ;
+   top: 2px;
+ }
